@@ -1,0 +1,26 @@
+
+print("=== AKILLI GÜVENLİK KAPISI ===")
+
+rol = input("Rolünüzü giriniz: ").strip().lower()
+
+try:
+    guvenlik = int(input("Güvenlik derecenizi giriniz: "))
+
+    # Türkçe karakter kullanmadan yazılan yönetici seçeneğini de kabul et
+    if rol == "yonetici":
+        rol = "yönetici"
+
+    if rol == "yönetici":
+        print("Erişim izni verildi. Hoş Geldin Yönetici.")
+
+    elif rol == "personel":
+        if guvenlik >= 3:
+            print("Erişim izni verildi. Laboratuvar alanına geçebilirsiniz.")
+        else:
+            print("Erişim engellendi. Yetersiz güvenlik derecesi")
+
+    else:
+        print("Hatalı rol tanımlaması! Güvenlik protokolü devreye girdi.")
+
+except ValueError:
+    print("Hatalı giriş! Güvenkik derecesi sayı olmalıdır.")
