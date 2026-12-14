@@ -1,0 +1,2 @@
+# akilli-guvenlik-kapisi
+adasdasdasdas
